@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brilliant Chess</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="mateVid"><video playsinline preload="auto" src="https://www.image2url.com/r2/default/videos/1796505969791-9d37ccc7-e80b-4b7d-b8a8-45f288be3563.mp4"></video></div>
+<div id="app">
+<div id="wrap">
+ <div class="bar"><div class="av">♟</div>Opponent</div>
+ <div id="bd"><div id="pl"></div><div id="over"></div></div>
+ <div class="bar"><div class="av">♙</div>You (White)</div>
+</div>
+<div id="side">
+ <h2>♟ Brilliant Chess</h2>
+ <div class="row">Opponent can move <label class="sw"><input type="checkbox" id="tg" checked><span></span></label></div>
+ <small id="st">Opponent is ON — they reply after each of your moves.</small>
+ <div id="mv"></div>
+ <button id="nw">New Game</button>
+ <button id="ckb">Test Checkmate</button>
+ <button id="drb">Test Draw</button>
+ <small id="ckn"></small>
+ <small>Every move is a brilliant move !! — click or drag pieces. Turn the opponent OFF to make as many moves in a row as you want.</small>
+</div></div>
+<script src="script.js"></script></body></html>
